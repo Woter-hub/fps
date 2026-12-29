@@ -28,7 +28,7 @@ public class FpsBoostMod {
             mc.options.entityShadows.set(false);
             mc.options.entityDistanceScaling.set(0.75);
             mc.options.mipmapLevels.set(0);
-            mc.options.renderClouds.set(CloudStatus.OFF);
+            mc.options.cloudStatus.set(CloudStatus.OFF);
             mc.options.biomeBlendRadius.set(0);
             mc.options.renderDistance.set(8);
             mc.options.simulationDistance.set(5);
