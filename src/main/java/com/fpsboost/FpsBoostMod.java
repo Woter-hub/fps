@@ -22,16 +22,17 @@ public class FpsBoostMod {
             applied = true;
 
             Minecraft mc = Minecraft.getInstance();
-            mc.options.particles.set(ParticleStatus.MINIMAL);
-            mc.options.graphicsMode.set(GraphicsStatus.FAST);
-            mc.options.ambientOcclusion.set(false);
-            mc.options.entityShadows.set(false);
-            mc.options.entityDistanceScaling.set(0.75);
-            mc.options.mipmapLevels.set(0);
-            mc.options.cloudStatus.set(CloudStatus.OFF);
-            mc.options.biomeBlendRadius.set(0);
-            mc.options.renderDistance.set(8);
-            mc.options.simulationDistance.set(5);
+
+            mc.options.particles().set(ParticleStatus.MINIMAL);
+            mc.options.graphicsMode().set(GraphicsStatus.FAST);
+            mc.options.ambientOcclusion().set(false);
+            mc.options.entityShadows().set(false);
+            mc.options.entityDistanceScaling().set(0.75);
+            mc.options.mipmapLevels().set(0);
+            mc.options.cloudStatus().set(CloudStatus.OFF);
+            mc.options.biomeBlendRadius().set(0);
+            mc.options.renderDistance().set(8);
+            mc.options.simulationDistance().set(5);
             mc.options.save();
         }
     }
