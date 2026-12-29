@@ -6,7 +6,8 @@ license="MIT"
 modId="fpsboost"
 version="1.0.0"
 displayName="FPS Boost Lite"
-description="Automatically sets graphics settings to minimum for weak devices."
+mixins=["fpsboost.mixins.json"]
+description="Engine-level performance patches for weak devices."
 
 [[dependencies.fpsboost]]
     modId="forge"
