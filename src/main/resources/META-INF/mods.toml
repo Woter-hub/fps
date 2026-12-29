@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[46,)"
+license="MIT"
+
+[[mods]]
+modId="fpsboost"
+version="1.0.0"
+displayName="FPS Boost Lite"
+description="Automatically sets graphics settings to minimum for weak devices."
+
+[[dependencies.fpsboost]]
+    modId="forge"
+    mandatory=true
+    versionRange="[46,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.fpsboost]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20,1.21)"
+    ordering="NONE"
+    side="CLIENT"
